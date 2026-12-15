@@ -1,11 +1,47 @@
 ---
-import Welcome from '../components/Welcome.astro';
+import '../styles/global.css'
 import Layout from '../layouts/Layout.astro';
+import Badge from '../components/Badge.astro';
+import LinkedInIcon from "../components/icons/Linkedin.astro";
+import GithubInIcon from "../components/icons/Github.astro";
+import MailInIcon from "../components/icons/Mail.astro";
+import SocialPill from '../components/SocialPill.astro';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Portfolio de midudev - Desarrollor y Programador de Aplicaciones con 1 año de experiencia">
+	<main>
+		<section class="w-full lg:w-[740px] mx-auto py-44 px-4">
+			<h1 class="text-[#1B2D2D] text-5xl font-bold flex flex-row flex-wrap items-center gap-x-4 pb-10">
+				Hey soy SamuDev 
+				<a href="https://www.linkedin.com/in/samuel-lorenzo-s%C3%A1nchez-07a67519b/" target="_blank" rel="noopener">
+					<Badge>¡Disponible para trabajar!</Badge>
+				</a>
+			</h1>
+			<h2 class="text-xl text-[#3A4E4E] leading-relaxed">
+				<span class="font-semibold text-[#3B7A79]">+1 año de experiencia.</span> Programador y Analista. 
+				De <span class="font-semibold text-[#C86D5E]">Canarias, España </span>. 
+				Especializado en desarrollar aplicaciones únicas.
+			</h2>
+			<ul>
+				<li>
+					<SocialPill href="https://www.linkedin.com/in/samuel-lorenzo-s%C3%A1nchez-07a67519b/">
+						<LinkedInIcon class="w-6 h-6" />
+						LinkedIn
+					</SocialPill>
+					<SocialPill href="https://github.com/SamLorenzoSanc">
+						<GithubInIcon class="w-6 h-6" />
+						Github
+					</SocialPill>
+					<SocialPill href="https://github.com/SamLorenzoSanc">
+						<MailInIcon class="w-6 h-6" />
+						Mail
+					</SocialPill>
+					
+				</li>	
+				<li><a href=""></a></li>
+				<li><a href=""></a></li>
+			</ul>
+		</section>
+	</main>
 </Layout>
